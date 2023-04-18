@@ -21,4 +21,4 @@ Se trabaja sobre la documentación del proyecto, analizando y completando la esp
 
 *Se termino de realizar el mapa de sitio.[AQUI](https://miro.com/welcomeonboard/Ykh1QlhEYkNvcGY4a3RBMUNteHV3bElNclVRUUN1WGVuMlM0a3FwTWY3aG13R0xnMWQzbFlFUThwMFVpbFhBOXwzNDU4NzY0NTM0NDM4NTM0MDE1fDI=?share_link_id=178557466844)
 
-*Se comenzó a desarrollar Modelo Entidad-Relación.[AQUI](https://drive.google.com/drive/u/0/folders/1g4y2-cP3uXeQdWQIBBIhGNvZmWujvERq)
+*Se comenzó a desarrollar Modelo Entidad-Relación.[AQUI](https://drive.google.com/file/d/1kMoaBjjemPu8MQy_yQp-sNWHHidZbR7f/view?usp=sharing)
