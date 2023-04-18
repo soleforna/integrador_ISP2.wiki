@@ -13,14 +13,13 @@ Se trabaja sobre la documentación del proyecto, analizando y completando la esp
 
 ## 15/04
 
-* Se desarrollaron los caso de uso. [AQUI](https://docs.google.com/document/d/1-vA8gFAATqXkMy2gPC9muNDroQrBnXCg/edit?
+* Se desarrollaron los caso de uso.[AQUI](https://docs.google.com/document/d/1-vA8gFAATqXkMy2gPC9muNDroQrBnXCg/edit?
 usp=sharing&ouid=112952407082748660233&rtpof=true&sd=true)
 
 * Se comenzó a realizar el mapa de sitio. [AQUI](https://miro.com/welcomeonboard/Ykh1QlhEYkNvcGY4a3RBMUNteHV3bElNclVRUUN1WGVuMlM0a3FwTWY3aG13R0xnMWQzbFlFUThwMFVpbFhBOXwzNDU4NzY0NTM0NDM4NTM0MDE1fDI=?share_link_id=877088217903)
 
 ## 16/04
 
-*Se termino de realizar el mapa de sitio [AQUI]
-(https://miro.com/welcomeonboard/Ykh1QlhEYkNvcGY4a3RBMUNteHV3bElNclVRUUN1WGVuMlM0a3FwTWY3aG13R0xnMWQzbFlFUThwMFVpbFhBOXwzNDU4NzY0NTM0NDM4NTM0MDE1fDI=?share_link_id=178557466844)
+*Se termino de realizar el mapa de sitio.[AQUI](https://miro.com/welcomeonboard/Ykh1QlhEYkNvcGY4a3RBMUNteHV3bElNclVRUUN1WGVuMlM0a3FwTWY3aG13R0xnMWQzbFlFUThwMFVpbFhBOXwzNDU4NzY0NTM0NDM4NTM0MDE1fDI=?share_link_id=178557466844)
 
-*Se comenzó a desarrollar Modelo Entidad-Relación [AQUI] (https://drive.google.com/drive/u/0/folders/1g4y2-cP3uXeQdWQIBBIhGNvZmWujvERq)
+*Se comenzó a desarrollar Modelo Entidad-Relación.[AQUI](https://drive.google.com/drive/u/0/folders/1g4y2-cP3uXeQdWQIBBIhGNvZmWujvERq)
