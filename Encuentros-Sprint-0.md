@@ -31,6 +31,5 @@ Se trabaja sobre la documentación del proyecto, analizando y completando la esp
 
 ## 20/04 
 
-*Se termino de desarrollar el Modelo Relacional.[AQUI](https://drive.google.com/drive/folders/1g4y2-cP3uXeQdWQIBBIhGNvZmWujvERq)
+*Se termino de desarrollar el Modelo Relacional.[AQUI](https://drive.google.com/file/d/1XtyfGZllfinc3kBHNeJ7DmtFwmEIgViQ/view?usp=sharing)
 
-*Se realizo el diagrama de clases.[AQUI](https://drive.google.com/drive/folders/1g4y2-cP3uXeQdWQIBBIhGNvZmWujvERq)
