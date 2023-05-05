@@ -22,3 +22,15 @@ Se trabaja sobre la documentación del proyecto, analizando y completando la esp
 *Se termino de realizar el mapa de sitio.[AQUI](https://miro.com/welcomeonboard/Ykh1QlhEYkNvcGY4a3RBMUNteHV3bElNclVRUUN1WGVuMlM0a3FwTWY3aG13R0xnMWQzbFlFUThwMFVpbFhBOXwzNDU4NzY0NTM0NDM4NTM0MDE1fDI=?share_link_id=178557466844)
 
 *Se comenzó a desarrollar Modelo Entidad-Relación.[AQUI](https://drive.google.com/file/d/1kMoaBjjemPu8MQy_yQp-sNWHHidZbR7f/view?usp=sharing)
+
+## 18/04 
+
+*Se termino de realizar el Modelo Entidad-Relación.[AQUI](https://drive.google.com/file/d/1kMoaBjjemPu8MQy_yQp-sNWHHidZbR7f/view?usp=sharing)
+
+*Se comenzo a desarrollar el Modelo Relacional.[AQUI]https://drive.google.com/drive/folders/1g4y2-cP3uXeQdWQIBBIhGNvZmWujvERq)
+
+## 20/04 
+
+*Se termino de desarrollar el Modelo Relacional.[AQUI]https://drive.google.com/drive/folders/1g4y2-cP3uXeQdWQIBBIhGNvZmWujvERq)
+
+*Se realizo el diagrama de clases.[AQUI]https://drive.google.com/drive/folders/1g4y2-cP3uXeQdWQIBBIhGNvZmWujvERq)
