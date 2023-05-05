@@ -27,10 +27,10 @@ Se trabaja sobre la documentación del proyecto, analizando y completando la esp
 
 *Se termino de realizar el Modelo Entidad-Relación.[AQUI](https://drive.google.com/file/d/1kMoaBjjemPu8MQy_yQp-sNWHHidZbR7f/view?usp=sharing)
 
-*Se comenzo a desarrollar el Modelo Relacional.[AQUI]https://drive.google.com/drive/folders/1g4y2-cP3uXeQdWQIBBIhGNvZmWujvERq)
+*Se comenzo a desarrollar el Modelo Relacional.[AQUI](https://drive.google.com/drive/folders/1g4y2-cP3uXeQdWQIBBIhGNvZmWujvERq)
 
 ## 20/04 
 
-*Se termino de desarrollar el Modelo Relacional.[AQUI]https://drive.google.com/drive/folders/1g4y2-cP3uXeQdWQIBBIhGNvZmWujvERq)
+*Se termino de desarrollar el Modelo Relacional.[AQUI](https://drive.google.com/drive/folders/1g4y2-cP3uXeQdWQIBBIhGNvZmWujvERq)
 
-*Se realizo el diagrama de clases.[AQUI]https://drive.google.com/drive/folders/1g4y2-cP3uXeQdWQIBBIhGNvZmWujvERq)
+*Se realizo el diagrama de clases.[AQUI](https://drive.google.com/drive/folders/1g4y2-cP3uXeQdWQIBBIhGNvZmWujvERq)
