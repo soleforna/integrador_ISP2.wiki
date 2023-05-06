@@ -33,3 +33,10 @@ Se trabaja sobre la documentación del proyecto, analizando y completando la esp
 
 *Se termino de desarrollar el Modelo Relacional.[AQUI](https://drive.google.com/file/d/1XtyfGZllfinc3kBHNeJ7DmtFwmEIgViQ/view?usp=sharing)
 
+# Sprint Retrospective Meeting
+
+## 21/04
+
+* El trabajo en equipo resultó muy productivo a la hora de desarrollar la documentación preliminar. La participación de todos los integrantes del grupo fue muy activa, pese a las diferencias en disponibilidad de tiempo y horarios. 
+
+*Consideramos que la falta de tiempo por cuestiones personales de cada uno podrá ser una dificultad para los próximos Sprint por lo que se llega a la conclusión de que la división de tareas en pequeños equipos y la colaboración entre todos será la clave para la nueva etapa.
