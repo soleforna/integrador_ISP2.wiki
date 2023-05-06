@@ -1,18 +1,23 @@
+
 ## 25\4 
 
-*Se comenzo con el desarollo del softwore, en FrontEnd donde se instalo Node.jd y Angula. 
-*Se creo los modulos y componentes correspondientes.
+* Se comenzó con el desarollo delaplicativo, en FrontEnd donde se instalo Node.jd y Angular. 
+* Se crearon los módulos y componentes correspondientes.
 
 ## 28\4
 
-* se trabajo en BackEnd, Donde instalamos Python y creamos una base de datos PostgresSQL.
+* se trabajo en BackEnd, donde instalamos Python y creamos una base de datos MySQL.
 * Instalamos Docker, para que nos ayude con contenedores.
 
 ## 1/5
 
-* Creamos un  entorno entorno virtua y instalamos Django.
-* instalamos las librerias necesarias para el proyecto.
+* Creamos un entorno entorno virtual e instalamos Django.
+* Instalamos las librerías necesarias para el proyecto.
 
 ## 2\5
-* Ejecutamos los comando que nos permitieron hacer  las migraciones.
-* Se comenzo a trabajar en los distintos componentes de la parte del proyecto que corresponde a Angular
+* Ejecutamos los comando que nos permitieron hacer las migraciones.
+* Se comenzó a trabajar en los distintos componentes de la parte del proyecto que corresponde a Angular
+* Se asignaron a los distintos integrantes del grupo el desarrollo de los diferentes componentes
+
+## 3/5
+* Se trabajó en decidir la estética del proyecto: fuentes a utilizar, paleta de colores y logo que representará la imagen de negocio. 
