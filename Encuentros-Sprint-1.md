@@ -21,4 +21,8 @@
 * Se asignaron a los distintos integrantes del grupo el desarrollo de los diferentes componentes
 
 ## 3/5
-* Se trabajó en decidir la estética del proyecto: fuentes a utilizar, paleta de colores y logo que representará la imagen de negocio. 
+* Se trabajó en decidir la estética del proyecto: fuentes a utilizar, paleta de colores y logo que representará la imagen de negocio.
+
+##7/5
+* Se trabajo sobre el landing page
+* Se trabajo  sobre el script sql de la base de datos 
