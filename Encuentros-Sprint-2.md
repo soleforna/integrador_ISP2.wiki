@@ -1,3 +1,9 @@
-9/5
+# Sprint Planning Meeting
 
-Se llevo a cabo la división de nuevas tareas.
+## 9\5
+
+* Se llevo a cabo la división de nuevas tareas.
+
+##11/5
+
+*
