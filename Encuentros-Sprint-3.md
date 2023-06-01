@@ -7,3 +7,7 @@
 ## 28\5
 
 *Se hizo el login, registro de usuarios y también mostrar los productos conectando angular con django.
+
+## 29\5
+
+*Se hizo el backend para la función del sistema de resetear contraseña olvidada y también se modifico el registrar un usuario. 
