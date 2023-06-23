@@ -17,3 +17,10 @@
 
 ## 18/06
 * Se trabajo en la edición del Demo final en video con participación de todo el equipo describiendo todas las funcionalidades.
+
+
+# Sprint Retrospective Meeting
+
+## 21/06
+
+* El trabajo en equipo, la división de tareas y la colaboración entre todos resultó muy productivo a la hora de desarrollar las funcionalidades. Fue la clave para superar las dificultades por diferencias en disponibilidad de tiempo y horarios. 
