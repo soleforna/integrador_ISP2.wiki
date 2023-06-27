@@ -1,0 +1,2 @@
+La participante "Leriaa" es resultado del error cometido por uno de nuestros integrantes que involuntariamente utilizó una cuenta de github distinta a la que venía utilizando para el proyecto de ISPC.
+Sin embargo es todo código hecho por nuestro grupo de trabajo y no se ha vuelto a cometer ese error. 
